@@ -1,0 +1,16 @@
+:root { --bs-body-bg: #f6f4eb; --bs-body-color: #232d24; --bs-link-color: #254634; }
+body { font-family: system-ui, sans-serif; }
+h1, h2, .navbar-brand { font-family: Georgia, serif; }
+img { width: 100%; height: auto; object-fit: cover; }
+.shop-hero { background: #e4e9d7; border-radius: 1rem; overflow: hidden; }
+.shop-hero img, .card img { aspect-ratio: 3/2; }
+.card { overflow: hidden; --bs-card-bg: #fffdf5; }
+.eyebrow { color: #4e5a4e; font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.btn-primary { --bs-btn-bg: #254634; --bs-btn-border-color: #254634; --bs-btn-hover-bg: #173122; --bs-btn-hover-border-color: #173122; }
+.btn-outline-primary { --bs-btn-color: #254634; --bs-btn-border-color: #254634; --bs-btn-hover-bg: #254634; --bs-btn-hover-border-color: #254634; }
+.accordion-button:not(.collapsed) { background: #e4e9d7; color: #232d24; }
+.site-footer { margin-top: 3rem; border-top: 1px solid #c9ccbd; padding-block: 1.25rem; }
+.embedded-form { position: static; width: min(100%, 56rem); margin: 0; padding: 1.5rem; border: 1px solid #c9ccbd; border-radius: .85rem; background: #fffdf5; }
+.skip-link { position: absolute; z-index: 1056; top: .5rem; left: .5rem; background: white; padding: .5rem; transform: translateY(-150%); }
+.skip-link:focus { transform: none; }
+:where(a, button, input, select, textarea):focus-visible { outline: .17rem solid #9c3a1f; outline-offset: .2rem; }
